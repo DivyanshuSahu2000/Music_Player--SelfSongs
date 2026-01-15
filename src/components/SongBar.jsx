@@ -22,7 +22,6 @@ const SongBar = () => {
     };
   }, [audio]);
   const togglePlay = () => setIsPlaying(!isPlaying);
-  // };
 
   const currentIndex = DATA.findIndex((song) => song.id === currentSong.id);
 
